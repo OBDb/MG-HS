@@ -1,0 +1,7 @@
+command_id: 710.718.22B921
+test_cases:
+- expected_values:
+    HS_GWM_ODO: 2160
+  response: |-
+    718100962B921000870
+    7182100086FAAAAAAAA

@@ -4,11 +4,11 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
-{ "hdr": "710", "rax": "718", "cmd": {"22": "B921"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022, 2023, 2024], "from": 2026 },
+{ "hdr": "710", "rax": "718", "cmd": {"22": "B921"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022, 2023, 2024, 2026], "from": 2028 },
   "signals": [
     {"id": "HS_GWM_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "710", "rax": "718", "cmd": {"22": "D001"}, "freq": 4, "dbgfilter": { "to": 2020, "years": [2022, 2023, 2024], "from": 2026 },
+{ "hdr": "710", "rax": "718", "cmd": {"22": "D001"}, "freq": 4, "dbgfilter": { "to": 2020, "years": [2022, 2023, 2024, 2026], "from": 2028 },
   "signals": [
     {"id": "HS_GWM_STATUS", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Vehicle gateway status"}
   ]},
@@ -138,32 +138,32 @@
   "signals": [
     {"id": "HS_DCDC_T", "path": "Electrical", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "celsius" }, "name": "DC/DC converter temperature"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B009"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B009"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_HVBAT_CMU02_MINVOLT", "path": "Battery.Modules.02", "fmt": {           "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 02 min voltage"},
     {"id": "HS_HVBAT_CMU02_MAXVOLT", "path": "Battery.Modules.02", "fmt": {"bix": 16, "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 02 max voltage"},
     {"id": "HS_HVBAT_CMU02_MINTEMP", "path": "Battery.Modules.02", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 02 min temperature"},
     {"id": "HS_HVBAT_CMU02_MAXTEMP", "path": "Battery.Modules.02", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 02 max temperature"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B011"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B011"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B011_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B011 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B019"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B019"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_HVBAT_CMU04_MINVOLT", "path": "Battery.Modules.04", "fmt": {           "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 04 min voltage"},
     {"id": "HS_HVBAT_CMU04_MAXVOLT", "path": "Battery.Modules.04", "fmt": {"bix": 16, "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 04 max voltage"},
     {"id": "HS_HVBAT_CMU04_MINTEMP", "path": "Battery.Modules.04", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 04 min temperature"},
     {"id": "HS_HVBAT_CMU04_MAXTEMP", "path": "Battery.Modules.04", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 04 max temperature"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B021"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B021"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_HVBAT_CMU05_MINVOLT", "path": "Battery.Modules.05", "fmt": {           "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 05 min voltage"},
     {"id": "HS_HVBAT_CMU05_MAXVOLT", "path": "Battery.Modules.05", "fmt": {"bix": 16, "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 05 max voltage"},
     {"id": "HS_HVBAT_CMU05_MINTEMP", "path": "Battery.Modules.05", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 05 min temperature"},
     {"id": "HS_HVBAT_CMU05_MAXTEMP", "path": "Battery.Modules.05", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 05 max temperature"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B029"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B029"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_HVBAT_CMU06_MINVOLT", "path": "Battery.Modules.06", "fmt": {           "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 06 min voltage"},
     {"id": "HS_HVBAT_CMU06_MAXVOLT", "path": "Battery.Modules.06", "fmt": {"bix": 16, "len": 16, "max": 10,   "div": 2000, "add": 1,   "unit": "volts"   }, "name": "HV battery module 06 max voltage"},
@@ -190,11 +190,11 @@
   "signals": [
     {"id": "HS_HVBAT_RAW_SOC", "path": "Battery.Internal", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery raw charge", "description": "HV battery raw charge"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B048"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B048"}, "freq": 1, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B048_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B048 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B056"}, "freq": 60, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B056"}, "freq": 60, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B056_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B056 raw value"}
   ]},
@@ -202,7 +202,7 @@
   "signals": [
     {"id": "HS_HVBAT_COOLANT_TEMP", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "div": 2, "add": -40, "unit": "celsius" }, "name": "HV battery coolant temperature"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B061"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B061"}, "freq": 30, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B061_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B061 raw value"}
   ]},
@@ -290,27 +290,27 @@
     {"id": "HS_HVBAT_CMU18_MINTEMP", "path": "Battery.Modules.18", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 18 min temperature"},
     {"id": "HS_HVBAT_CMU18_MAXTEMP", "path": "Battery.Modules.18", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "div": 2,    "add": -40, "unit": "celsius" }, "name": "HV battery module 18 max temperature"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B110"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B110"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B110_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B110 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B111"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B111"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B111_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B111 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B112"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B112"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B112_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B112 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B113"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B113"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B113_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B113 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B114"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B114"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B114_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B114 raw value"}
   ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B115"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B115"}, "freq": 180, "dbgfilter": { "to": 2024, "years": [2026], "from": 2028 },
   "signals": [
     {"id": "HS_BMS_B115_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module B115 raw value"}
   ]},

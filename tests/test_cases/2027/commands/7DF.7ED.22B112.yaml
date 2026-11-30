@@ -1,0 +1,8 @@
+command_id: 7DF.7ED.22B112
+test_cases:
+- expected_values:
+    HS_BMS_B112_RAW: 37830
+  response: 7ED0562B11293C6
+- expected_values:
+    HS_BMS_B112_RAW: 37890
+  response: 7ED0562B1129402
