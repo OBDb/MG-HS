@@ -1,8 +1,32 @@
 command_id: 7DF.7ED.22B011
 test_cases:
 - expected_values:
+    HS_BMS_B011_RAW: 2480
+  response: 7ED0562B01109B0
+- expected_values:
+    HS_BMS_B011_RAW: 2510
+  response: 7ED0562B01109CE
+- expected_values:
+    HS_BMS_B011_RAW: 2570
+  response: 7ED0562B0110A0A
+- expected_values:
+    HS_BMS_B011_RAW: 2590
+  response: 7ED0562B0110A1E
+- expected_values:
+    HS_BMS_B011_RAW: 2620
+  response: 7ED0562B0110A3C
+- expected_values:
     HS_BMS_B011_RAW: 2690
   response: 7ED0562B0110A82
 - expected_values:
+    HS_BMS_B011_RAW: 2710
+  response: 7ED0562B0110A96
+- expected_values:
     HS_BMS_B011_RAW: 2730
   response: 7ED0562B0110AAA
+- expected_values:
+    HS_BMS_B011_RAW: 2740
+  response: 7ED0562B0110AB4
+- expected_values:
+    HS_BMS_B011_RAW: 2750
+  response: 7ED0562B0110ABE
