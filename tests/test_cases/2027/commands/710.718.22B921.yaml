@@ -16,12 +16,12 @@ test_cases:
     718100962B921000A00
     718210009BCAAAAAAAA
 - expected_values:
-    HS_GWM_ODO: 2816
-  response: |-
-    718100962B921000B00
-    71821000AC4AAAAAAAA
-- expected_values:
     HS_GWM_ODO: 3008
   response: |-
     718100962B921000BC0
     71821000BC0AAAAAAAA
+- expected_values:
+    HS_GWM_ODO: 3072
+  response: |-
+    718100962B921000C00
+    71821000BC3AAAAAAAA
