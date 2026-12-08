@@ -21,10 +21,10 @@
   ]},
 { "hdr": "724", "rax": "72C", "cmd": {"22": "B003"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "HS_TT_FL", "path": "Tires", "fmt": {           "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Front left tire temperature"},
-    {"id": "HS_TT_FR", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Front right tire temperature"},
-    {"id": "HS_TT_RR", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Rear right tire temperature"},
-    {"id": "HS_TT_RL", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Rear left tire temperature"}
+    {"id": "HS_TT_FL", "path": "Tires", "fmt": {           "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Front left tire temperature",  "suggestedMetric": "frontLeftTireTemperature"},
+    {"id": "HS_TT_FR", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"},
+    {"id": "HS_TT_RR", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Rear right tire temperature",  "suggestedMetric": "rearRightTireTemperature"},
+    {"id": "HS_TT_RL", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Rear left tire temperature",   "suggestedMetric": "rearLeftTireTemperature"}
   ]},
 { "hdr": "740", "cmd": {"22": "E101"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -75,7 +75,7 @@
   ]},
 { "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B042"}, "freq": 1,
   "signals": [
-    {"id": "HS_HBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 450, "min": 300, "div": 4, "unit": "volts" }, "name": "High voltage battery voltage"}
+    {"id": "HS_HBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 450, "min": 300, "div": 4, "unit": "volts" }, "name": "High voltage battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B043"}, "freq": 1,
   "signals": [
@@ -176,11 +176,11 @@
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B042"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "HS_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 4, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "HS_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 4, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B043"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "HS_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 638.375, "min": -1000, "div": 40, "add": -1000, "unit": "amps" }, "name": "HV battery current"}
+    {"id": "HS_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 638.375, "min": -1000, "div": 40, "add": -1000, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B045"}, "freq": 60, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -316,7 +316,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B034"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "HS_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "HS_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B036"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -324,7 +324,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B043"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022, 2023, 2024], "from": 2026 },
   "signals": [
-    {"id": "HS_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level"}
+    {"id": "HS_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B140"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
