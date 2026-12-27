@@ -79,7 +79,7 @@
   ]},
 { "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B043"}, "freq": 1,
   "signals": [
-    {"id": "HS_HBAT_C", "path": "Battery", "fmt": { "len": 16, "max": 638.375, "min": -1000, "div": 40, "add": -1000, "unit": "milliamps" }, "name": "High voltage battery current"}
+    {"id": "HS_HBAT_C", "path": "Battery", "fmt": { "len": 16, "max": 638.375, "min": -1000, "div": 40, "add": -1000, "unit": "amps" }, "name": "High voltage battery current"}
   ]},
 { "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B046"}, "freq": 1,
   "signals": [
